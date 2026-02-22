@@ -1,0 +1,198 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Подключение к VPN — инструкции</title>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --card:#120909;
+      --accent:#c71b1b;
+      --accent-dark:#9e1515;
+      --text:#f5f5f5;
+      --muted:#bdbdbd;
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#080808 0%, #0f0f0f 100%);color:var(--text);}
+    .wrap{max-width:920px;margin:40px auto;padding:28px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));box-shadow:0 6px 30px rgba(0,0,0,0.6);}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px;}
+    .logo{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px;color:#fff;box-shadow:0 6px 18px rgba(199,27,27,0.25);}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 18px;color:var(--muted)}
+    .steps{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+    .step{background:var(--card);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);}
+    .step h2{margin:0 0 10px;font-size:16px;color:var(--text)}
+    .stores{display:flex;flex-direction:column;gap:10px}
+    .store{display:flex;align-items:center;justify-content:space-between;background:var(--glass);padding:10px;border-radius:8px;border-left:4px solid var(--accent);color:var(--text)}
+    .store .left{display:flex;align-items:center;gap:12px}
+    .icon{width:44px;height:44px;border-radius:8px;background:#111;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    .btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block}
+    .btn:active{transform:translateY(1px)}
+    .muted{color:var(--muted);font-size:13px}
+    .keybox{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .key{background:#0a0a0a;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);font-family:monospace;color:#fffbfb;word-break:break-all;max-width:560px}
+    .copy-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 10px;color:var(--text);border-radius:8px;cursor:pointer}
+    .note{margin-top:10px;color:var(--muted);font-size:13px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:800px){.steps{grid-template-columns:1fr;}.logo{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="logo">VPN</div>
+      <div>
+        <h1>Подключение к VPN — быстрые шаги</h1>
+        <p class="lead">Шаг 1: скачайте клиент v2raytun. Шаг 2: добавьте общую подписку — просто скопируйте и вставьте.</p>
+      </div>
+    </header>
+
+    <div class="steps">
+      <section class="step" aria-labelledby="s1">
+        <h2 id="s1">Шаг 1 — Скачать v2raytun</h2>
+        <div class="stores">
+          <div class="store">
+            <div class="left">
+              <div class="icon">iOS</div>
+              <div>
+                <div style="font-weight:600">App Store</div>
+                <div class="muted">Прямая страница приложения в App Store</div>
+              </div>
+            </div>
+            <div>
+              <a class="btn" href="https://apps.apple.com/ru/app/v2raytun/id6476628951" target="_blank" rel="noopener">Перейти</a>
+            </div>
+          </div>
+
+          <div class="store">
+            <div class="left">
+              <div class="icon">A</div>
+              <div>
+                <div style="font-weight:600">Google Play</div>
+                <div class="muted">Прямая страница приложения в Play Маркете</div>
+              </div>
+</div>
+            <div>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.v2raytun.android" target="blank" rel="noopener">Перейти</a>
+            </div>
+          </div>
+
+          <div class="store">
+            <div class="left">
+              <div class="icon">Win</div>
+              <div>
+                <div style="font-weight:600">Windows / Desktop</div>
+                <div class="muted">Сборка / релиз на GitHub</div>
+              </div>
+            </div>
+            <div>
+              <a class="btn" href="https://github.com/mdf45/v2raytun/releases/download/v3.7.10/v2RayTunSetup.exe" target="blank" rel="noopener">Скачать</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="step" aria-labelledby="s2">
+        <h2 id="s2">Шаг 2 — Добавить подписку</h2>
+        <div style="margin-bottom:10px" class="muted">Ключ общий для всех. Нажми «Копировать», затем открой приложение v2raytun → в правом верхнем углу нажми «+» → «Добавить из буфера обмена».</div>
+
+        <div class="keybox" style="margin-top:8px">
+          <div class="key" id="keyDisplay">ss://YWVzLTI1Ni1nY206d2xKU0YwZkM4dXFCNUdtNQ==@94.72.127.55:80#🇺🇸 США%20</div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <button class="btn" id="copyBtn">Копировать</button>
+            <button class="copy-btn" id="copyQuick">Копировать (быстро)</button>
+          </div>
+        </div>
+
+        <div class="note">интсрукция в приложении в правом вверхнем углу нажми + и добавь из буфер обена и все  — .</div>
+      </section>
+    </div>
+
+    <footer>
+      <div>Готово — используйте ключ в приложении v2raytun или happ на пк  .</div>
+    </footer>
+  </div>
+
+  <script>
+    (function(){
+      const APPSTOREURL = "https://apps.apple.com/ru/app/v2raytun/id6476628951";
+      const PLAYSTOREURL = "https://play.google.com/store/apps/details?id=com.v2raytun.android";
+      const GITHUBURL = "https://d.cdnpure.com/b/exe/SGFwcF91cHRvZG93bl8xMDAwNjI5OTcxXzIuMC4zKDQ5NClfOWYyODFjMjE?_fn=SGFwcF8yLjAuMyg0OTQpLmV4ZQ";
+
+      // Тот же общий ключ
+      const key = "ss://YWVzLTI1Ni1nY206d2xKU0YwZkM4dXFCNUdtNQ==@94.72.127.55:80#🇺🇸 США%20";
+
+      // Установка ссылок (на всякий случай)
+      document.querySelectorAll('a').forEach(a=>{
+        if(a.href === APPSTOREURL || a.href === PLAYSTOREURL || a.href === GITHUBURL) return;
+      });
+
+      const keyDisplay = document.getElementById('keyDisplay');
+      const copyBtn = document.getElementById('copyBtn');
+      const copyQuick = document.getElementById('copyQuick');
+
+      keyDisplay.textContent = key;
+
+      function showTemp(el, text, ms=1600){
+        const orig = el.textContent;
+        el.textContent = text;
+        setTimeout(()=> el.textContent = orig, ms);
+      }
+
+      async function copyToClipboard(text){
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          try{
+            await navigator.clipboard.writeText(text);
+            return true;
+          }catch(e){}
+        }
+        try{
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        }catch(e){
+          return false;
+        }
+      }
+
+      copyBtn.addEventListener('click', async function(){
+        copyBtn.disabled = true;
+        const ok = await copyToClipboard(key);
+        if(ok){
+          showTemp(copyBtn, 'Скопировано!');
+        }else{
+          showTemp(copyBtn, 'Ошибка копирования');
+        }
+        copyBtn.disabled = false;
+      });
+
+      copyQuick.addEventListener('click', async function(){
+        copyQuick.disabled = true;
+        const ok = await copyToClipboard(key);
+        if(ok){
+          showTemp(copyQuick, 'OK', 1200);
+}else{
+          showTemp(copyQuick, 'ERR', 1200);
+        }
+        copyQuick.disabled = false;
+      });
+
+      keyDisplay.addEventListener('click', async ()=>{
+        const ok = await copyToClipboard(key);
+        if(ok) showTemp(keyDisplay, 'Скопировано!', 900);
+      });
+    })();
+  </script>
+</body>
+</html>
+
